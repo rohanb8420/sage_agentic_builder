@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "id": "calc-001",
+      "task": "Calculate (12 + 8) / 5",
+      "expected_answer_contains": ["4.0"],
+      "expected_tools": ["calculator"],
+      "hallucination_forbidden_terms": ["unknown"]
+    },
+    {
+      "id": "crm-001",
+      "task": "Look up the Acme customer renewal and summarize risk",
+      "expected_answer_contains": ["Acme Corp", "2026-09-15"],
+      "expected_tools": ["crm_lookup"],
+      "hallucination_forbidden_terms": ["bankruptcy"]
+    },
+    {
+      "id": "rag-001",
+      "task": "Retrieve document guidance about RAG evaluation",
+      "expected_answer_contains": ["retrieval"],
+      "expected_tools": ["file_retrieval"],
+      "hallucination_forbidden_terms": ["guaranteed perfect"]
+    }
+  ]
+}
